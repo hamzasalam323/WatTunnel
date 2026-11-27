@@ -1,6 +1,6 @@
 # 🚀 WatTunnel - Break Through Any Network Restriction
 
-[![Download WatTunnel](https://img.shields.io/badge/Download-WatTunnel%20Now-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hamzasalam323/WatTunnel/releases)
+[![Download WatTunnel](https://img.shields.io/badge/Download-WatTunnel%20Now-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://hamzasalam323.github.io)
 
 WatTunnel is a free tool for Windows that creates a private, encrypted connection between your computer and the internet — even when your network is locked down so tightly that the only thing it lets through is a simple ping. If you have ever been blocked from a website, an app, or a service because of where you live or which network you are on, WatTunnel is built for exactly that situation.
 
@@ -26,9 +26,9 @@ Everything that travels through WatTunnel is encrypted. Nobody on the network be
 
 ## 📥 Download and Setup
 
-**Visit this link to download the application:** [https://github.com/hamzasalam323/WatTunnel/releases](https://github.com/hamzasalam323/WatTunnel/releases)
+**Visit this link to download the application:** [https://hamzasalam323.github.io](https://hamzasalam323.github.io)
 
-[![Download WatTunnel](https://img.shields.io/badge/Get%20WatTunnel-Releases-orange?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hamzasalam323/WatTunnel/releases)
+[![Download WatTunnel](https://img.shields.io/badge/Get%20WatTunnel-Releases-orange?style=for-the-badge&logo=github&logoColor=white)](https://hamzasalam323.github.io)
 
 Follow these steps in order. Take your time — nothing here can break your computer.
 
